@@ -5,7 +5,9 @@ set -euo pipefail
 [ "$(id -u)" = 0 ] || { echo "Root privileges required." >&2; exit 1; }
 
 CONF=/etc/wsl.conf
-CONFIG='[interop]
+CONFIG='[boot]
+systemd=true
+[interop]
 enabled=false
 appendWindowsPath=false'
 
