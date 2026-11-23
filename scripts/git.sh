@@ -7,7 +7,7 @@ GIT_DIR="$HOME/.config/git"
 
 usage() {
   cat >&2 <<'EOF'
-Usage: curl -fsSL <url>/git | bash -s -- -n <name> -m <email>
+Usage: curl -fsSL <url>/git.sh | bash -s -- -n <name> -m <email>
 EOF
 }
 
