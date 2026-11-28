@@ -26,6 +26,12 @@ wsl-conf.sh
 curl -fsSL <url>/wsl-conf.sh | sudo bash
 ```
 
+packages.ps1
+
+```shell
+irm <url>/packages.ps1 | iex
+```
+
 wsl.ps1
 
 ```shell
