@@ -44,12 +44,14 @@ mise use -g gh
 mise use -g github:zsuroy/ctty
 mise use -g java@temurin-25
 mise use -g node@24
+mise use -g npm:@alibaba-group/open-code-review
 mise use -g npm:@dbx-app/cli
 mise use -g npm:agent-browser
 mise use -g npm:markdownlint-cli2
 mise use -g npm:taze
 mise use -g pi
 mise use -g pnpm
+mise use -g uv
 '@
 
 $Packages -split "`r?`n" | Where-Object { $_.Trim() -and -not $_.Trim().StartsWith('#') } | ForEach-Object {
