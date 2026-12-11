@@ -24,16 +24,14 @@ scoop install extras/helium
 scoop install extras/hibit-uninstaller
 scoop install extras/idea
 scoop install extras/localsend
-scoop install extras/magpie-ai
 scoop install main/mise
 scoop install extras/mpv
-scoop install extras/quicklook
 scoop install extras/rufus
 scoop install extras/snipaste
 scoop install extras/ventoy
 scoop install extras/vscode
 scoop install https://github.com/serosme/luozi/releases/download/latest/luozi.json
-scoop install https://github.com/serosme/tools/releases/download/latest/tools.json
+scoop install https://github.com/serosme/tools/releases/download/latest/mingling.json
 
 # winget apps
 winget install -e --id Microsoft.VCRedist.2015+.x64
@@ -44,9 +42,9 @@ mise use -g gh
 mise use -g github:zsuroy/ctty
 mise use -g java@temurin-25
 mise use -g node@24
-mise use -g npm:@alibaba-group/open-code-review
 mise use -g npm:@dbx-app/cli
 mise use -g npm:agent-browser
+mise use -g npm:agent-desktop
 mise use -g npm:markdownlint-cli2
 mise use -g npm:taze
 mise use -g pi
