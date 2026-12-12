@@ -55,10 +55,9 @@ mise use -g pnpm
 mise use -g uv
 '@
 
-$Packages -split "`r?`n" | Where-Object { $_.Trim() -and -not $_.Trim().StartsWith('#') } | ForEach-Object {
+$Packages -split "`r?`n" | Where-Object { $_ -notmatch '^\s*(#|$)' } | ForEach-Object {
     Write-Host "Execute '$_'? [Y/n] " -NoNewline
-    $key = [Console]::ReadKey($true)
-    if ($key.Key -eq 'N') {
+    if ([Console]::ReadKey($true).Key -eq 'N') {
         Write-Host "n"
         return
     }

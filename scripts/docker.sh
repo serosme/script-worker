@@ -4,12 +4,9 @@ set -euo pipefail
 
 [ "$(id -u)" = 0 ] || { echo "Root privileges required." >&2; exit 1; }
 
-curl -fsSL https://get.docker.com -o get-docker.sh
-
 export DOWNLOAD_URL=https://mirrors.cernet.edu.cn/docker-ce
-sh get-docker.sh
 
-rm -f get-docker.sh
+curl -fsSL https://get.docker.com | sh
 
 if [ -n "${SUDO_USER:-}" ]; then
     usermod -aG docker "$SUDO_USER"
