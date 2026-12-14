@@ -19,6 +19,7 @@ git clone --depth 1 https://github.com/ScoopInstaller/Versions.git .\scoop\bucke
 scoop install main/7zip
 scoop install main/aria2-next
 scoop install extras/dbx
+scoop install versions/deepseek-harness-pre
 scoop install extras/easytier
 scoop install extras/flclash
 scoop install main/git
