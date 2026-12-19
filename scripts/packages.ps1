@@ -23,7 +23,7 @@ scoop install versions/deepseek-harness-pre
 scoop install extras/easytier
 scoop install extras/flclash
 scoop install main/git
-scoop install extras/helium
+scoop install https://script.seros.me/helium.json
 scoop install extras/hibit-uninstaller
 scoop install extras/idea
 scoop install versions/llama.cpp-vulkan
